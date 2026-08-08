@@ -35,7 +35,7 @@
         .btn-print:hover { background: #1e7e34; }
         
         .print-area { 
-            width: 210mm; 
+            width: 190mm;
             margin: 0 auto;
             background: white;
         }
@@ -43,7 +43,7 @@
         .label-row { 
             display: flex; 
             width: 100%;
-            height: 74mm; 
+            height: 65mm;
             box-sizing: border-box;
             border-bottom: 2px dashed #d3d3d3; 
             page-break-inside: avoid;
@@ -65,27 +65,26 @@
         }
         
         .label-text { 
-            font-size: 32px; 
+            font-size: 28px; 
             font-weight: bold; 
             margin-bottom: 3mm; 
             letter-spacing: 1px;
         }
         
         .label canvas { 
-            width: 55mm; 
-            height: 55mm; 
+            width: 45mm;
+            height: 45mm; 
         }
 
         @media print {
             @page { 
                 size: A4 portrait;
-                margin: 0; 
+                margin: 15mm 10mm;
             }
             body { 
                 margin: 0; 
                 padding: 0; 
                 background: white;
-                padding-top: 1mm; 
             }
             .controls { 
                 display: none; 
@@ -150,7 +149,7 @@
                 new QRious({
                     element: canvas,
                     value: id,
-                    size: 400, 
+                    size: 350,
                     level: 'H' 
                 });
 
